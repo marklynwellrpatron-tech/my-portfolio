@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #111;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    font-size: 22px;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #bdbdbd;
+}
+
+/* Main Container */
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.home {
+    text-align: center;
+}
+
+/* Profile Picture */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #222;
+    margin-bottom: 15px;
+}
+
+/* Headings */
+h1 {
+    color: #111;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #222;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs and Lists */
+.container p {
+    margin-bottom: 12px;
+}
+
+.container ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+/* Motto Section */
+.motto {
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+}
+
+.motto p {
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #111;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #444;
+}
+
+/* Contact Section */
+.contact-info {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.contact-info a {
+    color: #222;
+    text-decoration: underline;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .container {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+
+    .navbar h2 {
+        font-size: 19px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
